@@ -1,0 +1,12 @@
+{
+  "name": "climacastai-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vercel dev",
+    "test:backend": "node --check api/weather-advice.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

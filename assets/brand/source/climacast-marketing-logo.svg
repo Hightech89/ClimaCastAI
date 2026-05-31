@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 2048 2048">
+  <rect width="2048" height="2048" fill="#020617"/>
+  <g transform="translate(514 170) scale(1.98)">
+    <defs>
+      <linearGradient id="scene" x1="0" y1="112" x2="0" y2="402">
+        <stop offset="0" stop-color="#24C8FF"/>
+        <stop offset="0.52" stop-color="#1177E8"/>
+        <stop offset="1" stop-color="#0635A5"/>
+      </linearGradient>
+      <linearGradient id="needle" x1="256" y1="54" x2="256" y2="278">
+        <stop offset="0" stop-color="#FFFFFF"/>
+        <stop offset="1" stop-color="#8DE1FF"/>
+      </linearGradient>
+      <clipPath id="sceneClip"><circle cx="256" cy="256" r="148"/></clipPath>
+    </defs>
+    <circle cx="256" cy="256" r="148" fill="url(#scene)" stroke="#06122C" stroke-width="8"/>
+    <path d="M111 315c74-37 158-7 289-46v132H111z" fill="#0B46BE" opacity="0.82" clip-path="url(#sceneClip)"/>
+    <circle cx="345" cy="153" r="44" fill="#FACC15"/>
+    <path d="M177 156l10 24 25 10-25 10-10 25-10-25-25-10 25-10z" fill="#FACC15"/>
+    <path d="M133 316c31-87 99-53 115-52 21-71 105-68 125 1 33-2 63 28 54 74-77 21-207 22-294-23z" fill="#E7F8FF" stroke="#9ED8FF" stroke-width="4"/>
+    <circle cx="256" cy="256" r="176" fill="none" stroke="#000000" stroke-width="30"/>
+    <path d="M104 128a194 194 0 0 1 135-61M289 66a194 194 0 0 1 119 62M409 315a194 194 0 0 1-120 131M224 445a194 194 0 0 1-120-131" fill="none" stroke="#CFEAFF" stroke-width="15"/>
+    <path d="M256 15l14 54h-28zM256 497l-14-54h28zM15 256l54-14v28zM497 256l-54 14v-28z" fill="#CFEAFF"/>
+    <path d="M256 28l51 214-51 34-51-34z" fill="url(#needle)" stroke="#071A5C" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M256 474l-51-232 51 34 51-34z" fill="#0B3DAD" stroke="#071A5C" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M256 276l51-34-51 232z" fill="#03165B"/>
+    <path d="M256 42l38 198-38 27z" fill="#EAF8FF" opacity="0.92"/>
+  </g>
+  <text x="1024" y="1330" text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="172" font-weight="760" fill="#FFFFFF">ClimaCast</text>
+  <text x="1024" y="1760" text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="66" font-weight="400" fill="#EAF8FF">Weather Compass</text>
+</svg>
